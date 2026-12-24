@@ -1,3 +1,8 @@
+[![CI](https://github.com/rezamezerji/luminous-erp/actions/workflows/ci.yml/badge.svg)](https://github.com/rezamezerji/luminous-erp/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.15-blue)
+![Django](https://img.shields.io/badge/django-6.1-darkgreen)
+[![License: Proprietary](https://img.shields.io/badge/license-Proprietary-red)](LICENSE)
+
 # Hi, I'm Reza Mezerji 👋
 
 Python / Django developer building **Luminous ERP** — a Persian-first
