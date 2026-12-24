@@ -11,7 +11,7 @@ soft-delete audit trail, and modular HR modules.
 
 ## Tech
 
-Python · Django · Django Admin · SQLite · PostgreSQL · Jalali · Viewflow
+Python · Django · Django Admin · SQLite · PostgreSQL · Viewflow
 
 ## Featured
 
