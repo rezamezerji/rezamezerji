@@ -1,4 +1,4 @@
-# Hi, I'm Reza Mezerji 👋
+# Hi, I'm Reza Mezerji
 
 Python / Django developer building **Luminous ERP** — a Persian-first
 enterprise resource planning system with Jalali calendar, RTL admin,
